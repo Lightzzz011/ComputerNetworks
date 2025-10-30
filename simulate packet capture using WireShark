@@ -1,0 +1,46 @@
+Steps to Simulate Packet Capture in Wireshark
+
+1. Install & Open Wireshark
+•	Download from: https://www.wireshark.org/
+•	Launch Wireshark → you will see a list of available network interfaces (like Wi-Fi, Ethernet, Loopback).
+
+2. Select an Interface to Capture
+•	Choose your active interface (e.g., Ethernet if you are connected to the internet via Ethernet).
+•	Double-click it to start capturing packets.
+
+3. Generate Network Traffic
+To simulate packets, you can:
+•	Open a web browser → visit any website (https://example.com)
+•	Ping a site → ping google.com (on Command Prompt/Terminal)
+•	Use file transfer, video streaming, etc.
+This creates packets for Wireshark to capture in real time.
+
+4. Observe Packet Capture
+•	You’ll see packets scrolling in the capture window.
+•	Columns include No., Time, Source, Destination, Protocol, Length, Info.
+o	The serial number of the packet in the order it was captured.
+o	Starts from 1 and increments for each packet.
+o	Timestamp when the packet was captured.
+o	By default, it shows the time in seconds since the capture started.
+o	The sender and receiver address of the packet could be an IP address (e.g., 192.168.1.2), a MAC address, or even a hostname (if Wireshark can resolve it).
+o	The size of the packet (in bytes) which includes header + payload.
+•	Common protocols you’ll observe:
+o	ARP (when resolving IP addresses)
+o	DNS (when resolving domain names)
+o	TCP/UDP (data transport)
+o	HTTP/HTTPS (if browsing websites)
+
+5. Stop the Capture
+•	Click the red square (Stop button) on the toolbar.
+•	Now you can analyze the captured packets.
+
+6. Apply Filters (for Simulation)
+Examples:
+•	http → shows only HTTP traffic
+•	dns → shows only DNS packets
+•	tcp.port == 80 → shows traffic on port 80
+•	ip.addr == 8.8.8.8 → shows traffic involving Google DNS
+
+7. Save the Capture
+•	Go to File → Save As → give a name (e.g., test_capture.pcapng).
+•	This file can later be opened for analysis.

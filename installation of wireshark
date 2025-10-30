@@ -1,0 +1,39 @@
+Steps to Install Wireshark:
+
+
+1. Download Wireshark
+Open a web browser and go to the official Wireshark website: https://www.wireshark.org.
+Click on Download and choose the correct version for your operating system (Windows, Linux, or macOS).
+
+2. Run the Installer
+
+Locate the downloaded file (e.g., Wireshark-win64-x.x.x.exe for Windows).
+Double-click to run the installer.
+
+3. Accept License Agreement
+The setup wizard will open.
+Read and accept the license agreement, then click Next.
+
+4. Select Components
+Choose the default components (Wireshark, TShark, Plugins).
+You may also select additional tools if needed. Click Next.
+
+5. Install WinPcap/Npcap
+Wireshark requires a packet capture library.
+Select Npcap (recommended) or WinPcap depending on the OS.
+Allow the installation to proceed.
+
+6. Choose Installation Folder
+By default, Wireshark will install in C:\Program Files\Wireshark.
+You can change it or continue with the default. Click Install.
+7. Installation Progress
+Wait for the files to copy and installation to complete.
+
+8. Finish Setup
+Once installation completes, click Finish.
+If prompted, restart the computer to enable packet capture drivers.
+
+9. Verify Installation
+Open Wireshark from the Start Menu (Windows) or Applications (Mac/Linux).
+Check if network interfaces are listed.
+Start a capture session to confirm proper installation

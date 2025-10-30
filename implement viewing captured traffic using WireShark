@@ -1,0 +1,29 @@
+1.	Install & Launch Wireshark: Download installer, run, accept WinPcap/Npcap installation (Npcap recommended).
+
+2.	Start a Basic Capture: 
+a.	Select the interface connected to the network
+b.	Click the blue shark-fin icon or double-click the interface name to start capturing.
+c.	Generate traffic: open https://example.com in a browser or  ping 8.8.8.8
+d.	Stop capture with the red square button.
+e.	Save the capture: File -> Save As and choose capture.pcapng
+
+3.	Use Capture Filters (to limit data collected): 
+Capture filters are set before starting the capture and use Berkeley Packet Filter (BPF) syntax.
+Capture only TCP traffic: tcp
+Capture only HTTP (port 80): tcp port 80
+Capture between two hosts: host 192.168.1.10 and host 192.168.1.1
+Capture traffic to/from a host: host 10.0.0.5
+
+4.	Set the capture filter in the input box next to the interface or from Capture -> Options.
+
+5.	Display filters are applied after capture and are far more powerful.
+Show only DNS queries: dns.flags.response == 0
+Show HTTP GET requests: http.request.method == "GET"
+Show TCP retransmissions: tcp.analysis.retransmission
+Show traffic to a specific IP: ip.addr == 192.168.1.5
+Show TLS handshakes: tls.handshake.type == 1
+
+6.	Inspect Packet Details
+	Select a packet in the top pane.
+	Middle pane: expanded protocol tree (Ethernet → IP → TCP → HTTP).
+	Bottom pane: raw packet bytes in hex and ASCII.
